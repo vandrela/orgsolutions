@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --blue: #0D5C63;     /* header bg, primary actions */
+  --teal: #8FDDE3;     /* light teal accent, subline text */
+  --stripe: #084C52;   /* dark stripe variant */
+  --amber: #C47A15;    /* CTA amber — kept for contrast */
+  --bg: #F0F9FA;       /* label/page background */
+  --navy: #0D5C63;     /* header, footer, dark sections */
+  --text: #0D3B3E;     /* body text on light bg */
+  --muted: #4a8a8e;
+}
+
+@theme inline {
+  --color-blue: var(--blue);
+  --color-teal: var(--teal);
+  --color-stripe: var(--stripe);
+  --color-amber: var(--amber);
+  --color-bg: var(--bg);
+  --color-navy: var(--navy);
+  --color-brand-text: var(--text);
+  --color-muted: var(--muted);
+  --font-heading: var(--font-montserrat);
+  --font-body: var(--font-inter);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-inter), Inter, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-montserrat), Montserrat, sans-serif;
+}
